@@ -4,9 +4,8 @@ A web app that tailors a resume to a specific job description (JD). Paste a JD, 
 
 ## Live demo
 
-- **App:** `<YOUR_VERCEL_URL>`
-- **API docs (Swagger):** `<YOUR_RENDER_URL>/docs`
-- **Repository:** `<YOUR_GITHUB_REPO_URL>`
+- **App:** `https://resume-customizer-frontend.vercel.app/`
+-
 
 > The backend runs on a free Render instance that sleeps when idle. The first request after a quiet period can take up to a minute. Open `<YOUR_RENDER_URL>/health` first to wake it up.
 
@@ -217,5 +216,5 @@ Details and examples are in [`backend/README.md`](backend/README.md).
 - DOCX input and OCR for scanned PDFs
 - Streaming the LLM output to the UI
 
-## Backend set-up instruction are defined in readme file of resume-customizer-backend repo.
+## Backend set-up instruction are defined in readme file of resume-customizer-backend repository.
 
